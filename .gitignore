@@ -1,0 +1,41 @@
+# 依赖
+node_modules/
+package-lock.json
+yarn.lock
+
+# SSH 密钥
+keys/
+*.pem
+*.key
+id_rsa*
+
+# 日志
+*.log
+logs/
+deployment-*.log
+
+# 构建输出
+dist/
+build/
+*.tgz
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+.DS_Store
+
+# 环境变量
+.env
+.env.local
+.env.*.local
+
+# 临时文件
+tmp/
+temp/
+*.tmp
+
+# 配置文件（生产环境）
+deploy.config.js

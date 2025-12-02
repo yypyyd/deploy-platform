@@ -1,0 +1,30 @@
+{
+  "name": "batch-deploy-tool",
+  "version": "1.0.0",
+  "description": "批量部署工具 - 将打包好的文件一次性部署到多台服务器",
+  "main": "lib/deployment-manager.js",
+  "bin": {
+    "deploy": "bin/deploy.js"
+  },
+  "scripts": {
+    "deploy": "node bin/deploy.js deploy",
+    "validate": "node bin/deploy.js validate",
+    "list": "node bin/deploy.js list",
+    "help": "node bin/deploy.js help"
+  },
+  "keywords": [
+    "deploy",
+    "batch",
+    "ssh",
+    "multi-server",
+    "automation"
+  ],
+  "author": "",
+  "license": "MIT",
+  "dependencies": {
+    "ssh2": "^1.14.0"
+  },
+  "engines": {
+    "node": ">=14.0.0"
+  }
+}
