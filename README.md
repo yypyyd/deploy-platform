@@ -17,7 +17,10 @@
 ### 前置要求
 
 - Node.js >= 14.0.0
-- npm 或 yarn
+
+- npm
+
+[node&npm下载](https://zhuanlan.zhihu.com/p/7314838716 "node&npm下载]")
 
 ### 安装步骤
 
@@ -33,7 +36,7 @@ npm install
 
 ### 1. 配置部署参数
 
-编辑 `deploy.config.js` 文件，配置你的服务器信息和部署参数(如果只看到`deploy.config.example.js`这个文件 ，请先复制它为`deploy.config.js`文件)：
+编辑 `deploy.config.js` 文件，配置你的服务器信息和部署参数(**如果只看到`deploy.config.example.js`这个文件 ，请先复制它为`deploy.config.js`文件)**：
 
 ```javascript
 module.exports = {
@@ -59,7 +62,9 @@ module.exports = {
 ```
 ### 2. 添加dist文件(打包后的dist文件)
 
-确保你的项目根目录下有一个`dist`文件，包含了要部署的应用文件。
+确保你的项目根目录下有一个`dist`文件，包含了要部署的文件(**自己要部署的项目,非本项目的包**)。
+
+![](/public/dist.png)
 
 ### 3. 验证配置
 
