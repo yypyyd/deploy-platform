@@ -1,6 +1,6 @@
 # 批量部署工具 (Batch Deploy Tool)
 
-一个轻量级的 Node.js 批量部署工具，支持将打包好的文件一次性部署到多台服务器。
+一个完整的批量部署解决方案，包含 CLI 工具和现代化 GUI 界面，支持将打包好的文件一次性部署到多台服务器。
 
 ## 功能特性
 
@@ -11,28 +11,72 @@
 - ✅ **目录上传** - 支持上传整个目录到服务器
 - ✅ **详细日志** - 完整的部署日志记录和保存
 - ✅ **配置验证** - 部署前验证配置文件完整性
+- ✅ **现代化 GUI** - Vue3 + Element Plus 构建的用户界面
+- ✅ **REST API** - Express 后端提供完整的 REST API
+- ✅ **实时监控** - 实时显示部署进度和日志
+
+## 项目结构
+
+```
+deploy-platform/
+├── deploy-platform-gui/        # Vue3 + Vite 前端应用（推荐使用）
+├── server/                     # Express 后端服务
+├── lib/                        # 原有的 Node.js CLI 工具
+└── README.md
+```
 
 ## 安装
 
 ### 前置要求
 
-- Node.js >= 14.0.0
+- Node.js >= 16.0.0
+- pnpm >= 8.0.0
 
-- npm
+[Node.js 下载](https://nodejs.org/)
 
-[node&npm下载](https://zhuanlan.zhihu.com/p/7314838716 "node&npm下载]")
-
-### 安装步骤
+### 安装 pnpm
 
 ```bash
-# 1. 进入项目目录
-cd deploy-platform
-
-# 2. 安装依赖
-npm install
+npm install -g pnpm
 ```
 
-## 快速开始
+## 快速开始 - GUI 版本（推荐）
+
+### 1. 安装后端依赖
+
+```bash
+cd server
+pnpm install
+```
+
+### 2. 启动后端服务
+
+```bash
+pnpm run dev
+```
+
+后端服务将在 `http://localhost:3000` 启动
+
+### 3. 安装前端依赖（新终端）
+
+```bash
+cd deploy-platform-gui
+pnpm install
+```
+
+### 4. 启动前端应用
+
+```bash
+pnpm run dev
+```
+
+前端应用将在 `http://localhost:5173` 启动
+
+### 5. 访问应用
+
+打开浏览器访问 `http://localhost:5173`
+
+## 快速开始 - CLI 版本（原有工具）
 
 ### 1. 配置部署参数
 
