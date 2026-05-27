@@ -1,4 +1,0 @@
-ignoredBuiltDependencies:
-  - cpu-features
-  - ssh2
-  - vue-demi

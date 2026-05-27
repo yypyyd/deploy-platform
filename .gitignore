@@ -1,41 +1,25 @@
-# 依赖
-node_modules/
-package-lock.json
-yarn.lock
-
-# SSH 密钥
-keys/
-*.pem
-*.key
-id_rsa*
-
-# 日志
+# Logs
+logs
 *.log
-logs/
-deployment-*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+lerna-debug.log*
 
-# 构建输出
-dist/
-build/
-*.tgz
+node_modules
+dist
+dist-ssr
+dist-server
+*.local
 
-# IDE
-.vscode/
-.idea/
-*.swp
-*.swo
-*~
+# Editor directories and files
+.vscode/*
+!.vscode/extensions.json
+.idea
 .DS_Store
-
-# 环境变量
-.env
-.env.local
-.env.*.local
-
-# 临时文件
-tmp/
-temp/
-*.tmp
-
-# 配置文件（生产环境）
-deploy.config.js
+*.suo
+*.ntvs*
+*.njsproj
+*.sln
+*.sw?

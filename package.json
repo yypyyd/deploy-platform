@@ -1,30 +1,35 @@
 {
-  "name": "batch-deploy-tool",
-  "version": "1.0.0",
-  "description": "批量部署工具 - 将打包好的文件一次性部署到多台服务器",
-  "main": "lib/deployment-manager.js",
-  "bin": {
-    "deploy": "bin/deploy.js"
-  },
+  "name": "deploy-platform",
+  "private": true,
+  "version": "0.0.0",
+  "type": "module",
   "scripts": {
-    "deploy": "node bin/deploy.js deploy",
-    "validate": "node bin/deploy.js validate",
-    "list": "node bin/deploy.js list",
-    "help": "node bin/deploy.js help"
+    "dev": "concurrently -n \"server,vite\" -c \"blue,green\" \"tsx server/src/index.ts\" \"vite\"",
+    "server": "tsx server/src/index.ts",
+    "client": "vite",
+    "build": "vue-tsc -b && vite build && tsc -p tsconfig.server.json",
+    "start": "node dist-server/index.js",
+    "preview": "vite preview"
   },
-  "keywords": [
-    "deploy",
-    "batch",
-    "ssh",
-    "multi-server",
-    "automation"
-  ],
-  "author": "",
-  "license": "MIT",
   "dependencies": {
-    "ssh2": "^1.14.0"
+    "@element-plus/icons-vue": "^2.3.2",
+    "cors": "^2.8.5",
+    "element-plus": "^2.12.0",
+    "express": "^5.2.1",
+    "ssh2": "^1.17.0",
+    "vue": "^3.5.24"
   },
-  "engines": {
-    "node": ">=14.0.0"
+  "devDependencies": {
+    "@types/cors": "^2.8.19",
+    "@types/express": "^5.0.6",
+    "@types/node": "^24.10.1",
+    "@types/ssh2": "^1.15.5",
+    "@vitejs/plugin-vue": "^6.0.1",
+    "@vue/tsconfig": "^0.8.1",
+    "concurrently": "^9.2.1",
+    "tsx": "^4.21.0",
+    "typescript": "~5.9.3",
+    "vite": "^7.2.4",
+    "vue-tsc": "^3.1.4"
   }
 }

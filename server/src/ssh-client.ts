@@ -139,7 +139,7 @@ export class SSHClient {
               writeStream.on('close', () => {
                 if (!streamError) callback()
               })
-              writeStream.on('error', (err) => {
+              writeStream.on('error', (err: Error) => {
                 streamError = true
                 callback(new Error(`上传文件失败 ${remotePath}: ${err.message}`))
               })
